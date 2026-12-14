@@ -1,0 +1,33 @@
+<body>
+    <table border="2">
+<tr>
+    <th>s_no</th>
+    <th>b_id</th>
+    <th>issued_book_name</th>
+    <th>author</th>
+    <th>issued_to</th>
+    <th>mu_libmem_id</th>
+    <th>date_of_issue</th>
+    <th>rec_back_date</th>
+    <th>revd_back</th>
+    <th>penalty</th>
+    <th>book_condition</th>
+</tr>
+{% for col in data%}
+<tr>
+    <td>{{col[0]}}</td>
+    <td>{{col[1]}}</td>
+    <td>{{col[2]}}</td>
+    <td>{{col[3]}}</td>
+    <td>{{col[4]}}</td>
+    <td>{{col[5]}}</td>
+    <td>{{col[6]}}</td>
+    <td>{{col[7]}}</td>
+    <td>{{col[8]}}</td>
+    <td>{{col[9]}}</td>
+    <td>{{col[10]}}</td>
+</tr>
+{%endfor%}
+<input type="button" value="print" onclick=window.print()>
+    </table>
+</body>

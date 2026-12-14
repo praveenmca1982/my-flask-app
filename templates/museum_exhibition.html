@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Museum Exhibition Entry</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(to right, #f0f4ff, #fffde7);
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #6a1b9a;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: auto;
+            width: 75%;
+            background-color: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        table td:first-child {
+            font-weight: bold;
+            background-color: #f3e5f5;
+            color: #4a148c;
+            width: 30%;
+        }
+
+        input[type="text"], input[type="number"] {
+            width: 95%;
+            padding: 8px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        input[type="submit"], input[type="button"] {
+            background-color: #6a1b9a;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin: 6px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s ease;
+        }
+
+        input[type="submit"]:hover, input[type="button"]:hover {
+            background-color: #8e24aa;
+        }
+    </style>
+</head>
+<body>
+    <h1>Museum Exhibition </h1>
+    <form method="POST" name="f">
+       <table>
+         <tr>
+            <td>Serial No</td>
+            <td><input type="number" name="t1"> {{ dropdown|safe }}</td>
+        </tr>
+            
+            <tr>
+                <td>Exhi Name</td>
+                <td><input type="text" name="t2"></td>
+            </tr>
+            <tr>
+                <td>Sub</td>
+                <td><input type="text" name="t3"></td>
+            </tr>
+            <tr>
+                <td>Hall No</td>
+                <td><input type="number" name="t4"></td>
+            </tr>
+            <tr>
+                <td>Exhi Incharge</td>
+                <td><input type="text" name="t5"></td>
+            </tr>
+            <tr>
+                <td>No Of Days</td>
+                <td><input type="number" name="t6"></td>
+            </tr>
+            <tr>
+                <td>Date From</td>
+                <td><input type="text" name="t7"></td>
+            </tr>
+            <tr>
+                <td>Date To</td>
+                <td><input type="text" name="t8"></td>
+            </tr>
+        </table>
+
+        <div class="button-container">
+            <input type="submit" formaction="http://127.0.0.1:5558/save" value="Save">
+            <input type="submit" formaction="http://127.0.0.1:5558/update" value="Update">
+            <input type="submit" formaction="http://127.0.0.1:5558/delete" value="Delete">
+            <input type="submit" formaction="http://127.0.0.1:5558/allsearch" value="All Search">
+            <input type="submit" formaction="http://127.0.0.1:5558/psearch" value="P Search">
+            <input type="submit" formaction="http://127.0.0.1:5558/spsearchformopen" value="Special Search">
+            <input type="submit" formaction="http://127.0.0.1:5252/menu" value="Home">
+            <input type="button" value="Clear" onclick="clearform()">
+        </div>
+    </form>
+
+    <script>
+        function clearform() {
+            f.t1.value = ""
+            f.t2.value = ""
+            f.t3.value = ""
+            f.t4.value = ""
+            f.t5.value = ""
+            f.t6.value = ""
+            f.t7.value = ""
+            f.t8.value = ""
+        }
+    </script>
+</body>
+</html>

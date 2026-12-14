@@ -1,0 +1,31 @@
+<body>
+    <table border="2">
+<tr>
+    <th>s_no</th>
+    <th>b_id</th>
+    <th>book_name</th>
+    <th>author</th>
+    <th>publication</th>
+    <th>date_of_purchase</th>
+    <th>date_of_entry</th>
+    <th>amt</th>
+    <th>seat_no</th>
+    <th>tot_amt</th>
+</tr>
+{% for col in data%}
+<tr>
+    <td>{{col[0]}}</td>
+    <td>{{col[1]}}</td>
+    <td>{{col[2]}}</td>
+    <td>{{col[3]}}</td>
+    <td>{{col[4]}}</td>
+    <td>{{col[5]}}</td>
+    <td>{{col[6]}}</td>
+    <td>{{col[7]}}</td>
+    <td>{{col[8]}}</td>
+    <td>{{col[9]}}</td>
+</tr>
+{%endfor%}
+<input type="button" value="print" onclick=window.print()>
+    </table>
+</body>

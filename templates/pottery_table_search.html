@@ -1,0 +1,31 @@
+<body>
+    <table border="2">
+<tr>
+    <th>an_id</th>
+    <th>pottery_name</th>
+    <th>age</th>
+    <th>doreg</th>
+    <th>color</th>
+    <th>condition1</th>
+    <th>est_cost</th>
+    <th>fut_life</th>
+    <th>type</th>
+    <th>source</th>
+</tr>
+{% for col in data%}
+<tr>
+    <td>{{col[0]}}</td>
+    <td>{{col[1]}}</td>
+    <td>{{col[2]}}</td>
+    <td>{{col[3]}}</td>
+    <td>{{col[4]}}</td>
+    <td>{{col[5]}}</td>
+    <td>{{col[6]}}</td>
+    <td>{{col[7]}}</td>
+    <td>{{col[8]}}</td>
+    <td>{{col[9]}}</td>
+</tr>
+{%endfor%}
+<input type="button" value="print" onclick=window.print()>
+    </table>
+</body>

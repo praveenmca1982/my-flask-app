@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Antique Entry Form</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(to right, #fff8e1, #f3e5f5);
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #6d4c41;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: auto;
+            width: 80%;
+            background-color: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        table td:first-child {
+            font-weight: bold;
+            background-color: #fbe9e7;
+            color: #4e342e;
+            width: 30%;
+        }
+
+        input[type="text"], input[type="number"] {
+            width: 95%;
+            padding: 8px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        input[type="submit"], input[type="button"] {
+            background-color: #6d4c41;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin: 6px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s ease;
+        }
+
+        input[type="submit"]:hover, input[type="button"]:hover {
+            background-color: #8d6e63;
+        }
+    </style>
+</head>
+<body>
+    <h1>Museum Master</h1>
+    <form method="POST" name="f">
+       <table>
+         <tr>
+            <td>An Id</td>
+            <td><input type="number" name="t1"> {{ dropdown|safe }}</td>
+        </tr>
+            
+            <tr>
+                <td>Antiq Name</td>
+                <td><input type="text" name="t2"></td>
+            </tr>
+            <tr>
+                <td>Doreg</td>
+                <td><input type="text" name="t3"></td>
+            </tr>
+            <tr>
+                <td>Condition1</td>
+                <td><input type="text" name="t4"></td>
+            </tr>
+            <tr>
+                <td>Source</td>
+                <td><input type="text" name="t5"></td>
+            </tr>
+            <tr>
+                <td>Estimated Cost</td>
+                <td><input type="number" name="t6"></td>
+            </tr>
+            <tr>
+                <td>Con Dept</td>
+                <td><input type="text" name="t7"></td>
+            </tr>
+            <tr>
+                <td>Con Person</td>
+                <td><input type="text" name="t8"></td>
+            </tr>
+            <tr>
+                <td>Mu Mem Id</td>
+                <td><input type="number" name="t9"></td>
+            </tr>
+            <tr>
+                <td>Mu Libmem Id</td>
+                <td><input type="number" name="t10"></td>
+            </tr>
+            <tr>
+                <td>Tkt No</td>
+                <td><input type="number" name="t11"></td>
+            </tr>
+            <tr>
+                <td>Tkt Type</td>
+                <td><input type="text" name="t12"></td>
+            </tr>
+        </table>
+
+        <div class="button-container">
+            <input type="submit" formaction="http://127.0.0.1:5568/save" value="Save">
+            <input type="submit" formaction="http://127.0.0.1:5568/update" value="Update">
+            <input type="submit" formaction="http://127.0.0.1:5568/delete" value="Delete">
+            <input type="submit" formaction="http://127.0.0.1:5568/allsearch" value="All Search">
+            <input type="submit" formaction="http://127.0.0.1:5568/psearch" value="P Search">
+            <input type="submit" formaction="http://127.0.0.1:5568/spsearchformopen" value="Special Search">
+            <input type="submit" formaction="http://127.0.0.1:5252/menu" value="Home">
+            <input type="button" value="Clear" onclick="clearform()">
+        </div>
+    </form>
+
+    <script>
+        function clearform() {
+            f.t1.value = ""
+            f.t2.value = ""
+            f.t3.value = ""
+            f.t4.value = ""
+            f.t5.value = ""
+            f.t6.value = ""
+            f.t7.value = ""
+            f.t8.value = ""
+            f.t9.value = ""
+            f.t10.value = ""
+            f.t11.value = ""
+            f.t12.value = ""
+        }
+    </script>
+</body>
+</html>

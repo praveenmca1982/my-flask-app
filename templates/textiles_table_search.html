@@ -1,0 +1,34 @@
+<body>
+    <table border="2">
+<tr>
+    <th>an_id</th>
+    <th>textile_name</th>
+    <th>doreg</th>
+    <th>color</th>
+    <th>length</th>
+    <th>fab_material</th>
+    <th>source</th>
+    <th>bidding</th>
+    <th>condition1</th>
+    <th>rel_period</th>
+    <th>rec_from</th>
+</tr>
+{% for col in data%}
+<tr>
+    <td>{{col[0]}}</td>
+    <td>{{col[1]}}</td>
+    <td>{{col[2]}}</td>
+    <td>{{col[3]}}</td>
+    <td>{{col[4]}}</td>
+    <td>{{col[5]}}</td>
+    <td>{{col[6]}}</td>
+    <td>{{col[7]}}</td>
+    <td>{{col[8]}}</td>
+    <td>{{col[9]}}</td>
+    <td>{{col[10]}}</td>
+    
+</tr>
+{%endfor%}
+<input type="button" value="print" onclick=window.print()>
+    </table>
+</body>

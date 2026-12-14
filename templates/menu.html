@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(to right, #f0f4ff, #e8f5e9);
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a237e;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        form {
+            text-align: center;
+        }
+
+        input[type="submit"] {
+            font-size: 14px;
+            padding: 10px 20px;
+            margin: 6px;
+            border: none;
+            border-radius: 6px;
+            background-color: #1a237e;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+            width: 220px;
+            display: inline-block;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #3949ab;
+            transform: scale(1.05);
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Menu Navigation</h1>
+    <form name="f" method="POST">
+        <div class="menu-container">
+            <input type="submit" value="Basic Tkt Table" formaction="/basic_tkt_table">
+            <input type="submit" value="Combo Tkt Table" formaction="/combo_tkt_table">
+            <input type="submit" value="Drama Tkt Table" formaction="/drama_tkt_table">
+            <input type="submit" value="Jewellery Table" formaction="/jewellery_table">
+            <input type="submit" value="Library Book Entry" formaction="/library_book_entry">
+            <input type="submit" value="Library Book Issue" formaction="/library_book_issue">
+            <input type="submit" value="Library Cd Issue" formaction="/library_cd_issue">
+            <input type="submit" value="Library Cds Entry" formaction="/library_cds_entry">
+            <input type="submit" value="Library Lost Book" formaction="/library_lost_book">
+            <input type="submit" value="Library Lost Cd" formaction="/library_lost_cd">
+            <input type="submit" value="Library Membership" formaction="/library_membership">
+            <input type="submit" value="Museum Exhibition" formaction="/museum_exhibition">
+            <input type="submit" value="Museum Master" formaction="/museum_master">
+            <input type="submit" value="Museum Membership" formaction="/museum_membership">
+            <input type="submit" value="Pottery Table" formaction="/pottery_table">
+            <input type="submit" value="Sculpture Table" formaction="/sculpture_table">
+            <input type="submit" value="Stone Table" formaction="/stone_table">
+            <input type="submit" value="Textiles Table" formaction="/textiles_table">
+        </div>
+    </form>
+</body>
+</html>

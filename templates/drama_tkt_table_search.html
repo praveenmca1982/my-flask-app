@@ -1,0 +1,33 @@
+<body>
+    <table border="2">
+<tr>
+    <th>s_no</th>
+    <th>drama_name</th>
+    <th>hall_no</th>
+    <th>no_of_children</th>
+    <th>amt_one_ch_tkt</th>
+    <th>no_of_adult</th>
+    <th>amt_one_ad_tkt</th>
+    <th>date_of_visit</th>
+    <th>time</th>
+    <th>seat_no</th>
+    <th>tot_amt</th>
+</tr>
+{% for col in data%}
+<tr>
+    <td>{{col[0]}}</td>
+    <td>{{col[1]}}</td>
+    <td>{{col[2]}}</td>
+    <td>{{col[3]}}</td>
+    <td>{{col[4]}}</td>
+    <td>{{col[5]}}</td>
+    <td>{{col[6]}}</td>
+    <td>{{col[7]}}</td>
+    <td>{{col[8]}}</td>
+    <td>{{col[9]}}</td>
+    <td>{{col[10]}}</td>
+</tr>
+{%endfor%}
+<input type="button" value="print" onclick=window.print()>
+    </table>
+</body>

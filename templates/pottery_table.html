@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Museum Membership Form</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(to right, #f0f4ff, #fffde7);
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #283593;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        form {
+            width: 80%;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        table td:first-child {
+            font-weight: bold;
+            background-color: #e8eaf6;
+            color: #1a237e;
+            width: 30%;
+        }
+
+        input[type="text"], input[type="number"] {
+            width: 95%;
+            padding: 8px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        input[type="submit"], input[type="button"] {
+            background-color: #283593;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin: 6px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s ease;
+        }
+
+        input[type="submit"]:hover, input[type="button"]:hover {
+            background-color: #3949ab;
+        }
+
+        .btn-danger {
+            background-color: #e74c3c;
+        }
+
+        .btn-danger:hover {
+            background-color: #c0392b;
+        }
+
+        .btn-secondary {
+            background-color: #9b59b6;
+        }
+
+        .btn-secondary:hover {
+            background-color: #8e44ad;
+        }
+
+        .btn-success {
+            background-color: #2ecc71;
+        }
+
+        .btn-success:hover {
+            background-color: #27ae60;
+        }
+    </style>
+</head>
+<body>
+    <h2>Pottery Table</h2>
+    <form method="POST" name="f">
+       <table>
+         <tr><td>An Id</td><td><input type="number" name="t1"> {{ dropdown|safe }}</td></tr>
+            <tr><td>Pottery Name</td><td><input type="text" name="t2"></td></tr>
+            <tr><td>Age</td><td><input type="number" name="t3"></td></tr>
+            <tr><td>Doreg</td><td><input type="text" name="t4"></td></tr>
+            <tr><td>Color</td><td><input type="text" name="t5"></td></tr>
+            <tr><td>Condition1</td><td><input type="text" name="t6"></td></tr>
+            <tr><td>Est Cost</td><td><input type="number" name="t7"></td></tr>
+            <tr><td>Fut Life</td><td><input type="number" name="t8"></td></tr>
+            <tr><td>Type</td><td><input type="text" name="t9"></td></tr>
+            <tr><td>Source</td><td><input type="text" name="t10"></td></tr>
+        </table>
+
+        <div class="button-container">
+            <input type="submit" formaction="http://127.0.0.1:5582/save" value="Save" class="btn-success">
+            <input type="submit" formaction="http://127.0.0.1:5582/update" value="Update" class="btn-secondary">
+            <input type="submit" formaction="http://127.0.0.1:5582/delete" value="Delete" class="btn-danger">
+            <input type="submit" formaction="http://127.0.0.1:5582/allsearch" value="All Search">
+            <input type="submit" formaction="http://127.0.0.1:5582/psearch" value="P Search">
+            <input type="submit" formaction="http://127.0.0.1:5582/spsearchformopen" value="Special Search">
+            <input type="submit" formaction="http://127.0.0.1:5252/menu" value="Home">
+            <input type="button" value="Clear" onclick="clearform()" class="btn-secondary">
+        </div>
+    </form>
+
+    <script>
+        function clearform() {
+            f.t1.value = ""
+            f.t2.value = ""
+            f.t3.value = ""
+            f.t4.value = ""
+            f.t5.value = ""
+            f.t6.value = ""
+            f.t7.value = ""
+            f.t8.value = ""
+            f.t9.value = ""
+            f.t10.value = ""
+        }
+    </script>
+</body>
+</html>

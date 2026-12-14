@@ -1,0 +1,35 @@
+<body>
+    <table border="2">
+<tr>
+    <th>an_id</th>
+    <th>antiq_name</th>
+    <th>doreg</th>
+    <th>condition1</th>
+    <th>source</th>
+    <th>estimated_cost</th>
+    <th>con_dept</th>
+    <th>con_person</th>
+    <th>mu_mem_id</th>
+    <th>mu_libmem_id</th>
+    <th>tkt_no</th>
+    <th>tkt_type</th>
+</tr>
+{% for col in data%}
+<tr>
+    <td>{{col[0]}}</td>
+    <td>{{col[1]}}</td>
+    <td>{{col[2]}}</td>
+    <td>{{col[3]}}</td>
+    <td>{{col[4]}}</td>
+    <td>{{col[5]}}</td>
+    <td>{{col[6]}}</td>
+    <td>{{col[7]}}</td>
+    <td>{{col[8]}}</td>
+    <td>{{col[9]}}</td>
+    <td>{{col[10]}}</td>
+    <td>{{col[11]}}</td>
+</tr>
+{%endfor%}
+<input type="button" value="print" onclick=window.print()>
+    </table>
+</body>

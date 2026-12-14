@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic Ticket Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #f0f8ff, #e6f7ff);
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #004080;
+            margin-bottom: 20px;
+        }
+
+        form {
+            width: 70%;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        table td {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        table td:first-child {
+            font-weight: bold;
+            background-color: #f2f2f2;
+            color: #004080;
+            width: 35%;
+        }
+
+        input[type="text"], input[type="number"] {
+            width: 95%;
+            padding: 8px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        input[type="submit"], input[type="button"] {
+            background-color: #004080;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin: 6px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        input[type="submit"]:hover, input[type="button"]:hover {
+            background-color: #0066cc;
+        }
+
+        .btn-danger {
+            background-color: #e74c3c;
+        }
+
+        .btn-danger:hover {
+            background-color: #c0392b;
+        }
+
+        .btn-success {
+            background-color: #2ecc71;
+        }
+
+        .btn-success:hover {
+            background-color: #27ae60;
+        }
+
+        .btn-secondary {
+            background-color: #9b59b6;
+        }
+
+        .btn-secondary:hover {
+            background-color: #8e44ad;
+        }
+    </style>
+</head>
+<body>
+    <h2>Basic Ticket Booking </h2>
+    <form method="POST" name="f">
+       <table>
+            <tr><td>Serial No</td><td><input type="number" name="t1"> {{ dropdown|safe }}</td></tr>
+            <tr><td>No Of Adult</td><td><input type="number" name="t2"></td></tr>
+            <tr><td>Amt One Ad Tkt</td><td><input type="number" name="t3"></td></tr>
+            <tr><td>No Of Children</td><td><input type="number" name="t4"></td></tr>
+            <tr><td>Amt One Ch Tkt</td><td><input type="number" name="t5"></td></tr>
+            <tr><td>Tot Amt</td><td><input type="number" name="t6"></td></tr>
+            <tr><td>Date Of Visit</td><td><input type="text" name="t7"></td></tr>
+            <tr><td>Time</td><td><input type="text" name="t8"></td></tr>
+        </table>
+
+        <div class="button-container">
+            <input type="submit" formaction="http://127.0.0.1:5544/save" value="Save" class="btn-success">
+            <input type="submit" formaction="http://127.0.0.1:5544/update" value="Update" class="btn-secondary">
+            <input type="submit" formaction="http://127.0.0.1:5544/delete" value="Delete" class="btn-danger">
+            <input type="submit" formaction="http://127.0.0.1:5544/allsearch" value="All Search">
+            <input type="submit" formaction="http://127.0.0.1:5544/psearch" value="P Search">
+            <input type="submit" formaction="http://127.0.0.1:5544/spsearchformopen" value="Special Search">
+            <input type="submit" formaction="http://127.0.0.1:5252/menu" value="Home">
+            <input type="button" value="Clear" onclick="clearform()" class="btn-secondary">
+        </div>
+    </form>
+
+    <script>
+        function clearform() {
+            f.t1.value = ""
+            f.t2.value = ""
+            f.t3.value = ""
+            f.t4.value = ""
+            f.t5.value = ""
+            f.t6.value = ""
+            f.t7.value = ""
+            f.t8.value = ""
+        }
+    </script>
+</body>
+</html>
